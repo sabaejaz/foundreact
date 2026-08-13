@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { supabase } from './supabaseClient'
-import Auth from './pages/Auth'
-import Report from './pages/Report'
+import Auth from './pages/auth'
+import Report from './pages/report'
 import Browse from './pages/Browse'
 
 function App() {
